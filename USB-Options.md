@@ -30,3 +30,6 @@ the config on the system will be overwritten, except of the scale calibration da
 ## Update system
 -- update
 
+## Sync time
+-- sync
+
