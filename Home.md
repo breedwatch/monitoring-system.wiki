@@ -2,7 +2,7 @@
 https://www.dropbox.com/s/1px75mku2jh7kq3/breedwatch.0.1.5.zip?dl=0
 
 # SSH
-admin password: beemorocks
+login: pi admin password: beemorocks
 
 # WLAN
 SSID = BREEDWATCH
