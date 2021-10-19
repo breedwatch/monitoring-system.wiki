@@ -10,7 +10,7 @@ PW = beemorocks
 
 # CSV
 
-format: time, device+location, hum, temp, weight, ds18b20x
+format: time, device+location, hum, temp, weight, ds18b20-1, ds18b20-2
 
 # IMPORTANT
 Format USB Stick to fat32
