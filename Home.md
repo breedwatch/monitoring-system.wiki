@@ -1,5 +1,5 @@
-# SD Image Link v.0.2.3
-https://www.dropbox.com/sh/54tcfpzwqhbrl2w/AADYcWHZ8A_2AnjeuwV-h8PXa?dl=0
+# SD Image Link v.0.2.3rev
+https://www.dropbox.com/s/tntkcb42eqr5k3p/2.3.rev.zip?dl=0
 
 # SSH
 login: pi admin password: beemorocks
